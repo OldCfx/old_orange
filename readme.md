@@ -2,6 +2,8 @@
 
 Discover our new interactive farming system for harvesting oranges on your FiveM server.
 
+![Preview](preview.gif)
+
 ## Main Features
 
 * **Immersive Harvesting:** Fluid progress bar with full animation. The player visually equips a realistically oriented rake to shake the branches.
